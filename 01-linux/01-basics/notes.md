@@ -11,3 +11,10 @@
 - cp: copies a file
 - mv: moves or renames a file
 - rm: deletes a file
+
+## Viewing and Searching Files
+
+- head: shows first lines of a file
+- tail: shows last lines of a file
+- wc -l: counts lines in a file
+- grep: searches text in a file
