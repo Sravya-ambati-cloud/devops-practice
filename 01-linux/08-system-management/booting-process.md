@@ -81,3 +81,17 @@ Booting = powering up the entire system and starting the OS at kernel level.
 1. What is the difference between BIOS and UEFI boot?
 2. Why is initramfs needed before mounting the real root filesystem?
 3. What is PID 1 in modern Linux, and what does it do?
+## Flowchart
+
+```mermaid
+flowchart TD
+    A["Power On"] --> B["BIOS / UEFI"]
+    B --> C["POST"]
+    C --> D["Boot Device Selection"]
+    D --> E["GRUB Bootloader"]
+    E --> F["Kernel + initramfs"]
+    F --> G["Root Filesystem Mount"]
+    G --> H["systemd - PID 1"]
+    H --> I["System Services"]
+    I --> J["Login Screen"]
+```
